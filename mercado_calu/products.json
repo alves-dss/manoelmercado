@@ -1,0 +1,22 @@
+[
+  { "codigo": "001", "nome": "Limpa Pneu AutoCraft",            "preco": 19.99,     "categoria": "Higiene",     "imagem": "" },
+  { "codigo": "002", "nome": "Arroz Branco Camil 5kg",          "preco": 27.90,     "categoria": "Padaria",     "imagem": "" },
+  { "codigo": "003", "nome": "Feijão Carioca Kicaldo 1kg",      "preco": 8.49,      "categoria": "Padaria",     "imagem": "" },
+  { "codigo": "004", "nome": "Azeite de Oliva Gallo 500ml",     "preco": 34.90,     "categoria": "Bebidas",     "imagem": "" },
+  { "codigo": "005", "nome": "Leite Integral Parmalat 1L",      "preco": 5.29,      "categoria": "Bebidas",     "imagem": "" },
+  { "codigo": "006", "nome": "Frango Inteiro Congelado 2kg",    "preco": 22.50,     "categoria": "Açougue",     "imagem": "" },
+  { "codigo": "007", "nome": "Picanha Bovina kg",               "preco": 89.90,     "categoria": "Açougue",     "imagem": "" },
+  { "codigo": "008", "nome": "Banana Prata (kg)",               "preco": 4.99,      "categoria": "Frutas",      "imagem": "" },
+  { "codigo": "009", "nome": "Maçã Fuji (kg)",                  "preco": 9.90,      "categoria": "Frutas",      "imagem": "" },
+  { "codigo": "010", "nome": "Tomate Italiano (kg)",            "preco": 6.99,      "categoria": "Verduras",    "imagem": "" },
+  { "codigo": "011", "nome": "Alface Crespa (unid.)",           "preco": 3.49,      "categoria": "Verduras",    "imagem": "" },
+  { "codigo": "012", "nome": "Detergente Ypê 500ml",            "preco": 2.99,      "categoria": "Higiene",     "imagem": "" },
+  { "codigo": "013", "nome": "Shampoo Seda 350ml",              "preco": 12.90,     "categoria": "Higiene",     "imagem": "" },
+  { "codigo": "014", "nome": "Refrigerante Coca-Cola 2L",       "preco": 9.99,      "categoria": "Bebidas",     "imagem": "" },
+  { "codigo": "015", "nome": "Suco de Laranja Del Valle 1L",    "preco": 7.49,      "categoria": "Bebidas",     "imagem": "" },
+  { "codigo": "016", "nome": "Pão de Forma Wickbold 500g",      "preco": 8.90,      "categoria": "Padaria",     "imagem": "" },
+  { "codigo": "017", "nome": "Iogurte Grego Danone 100g",       "preco": 4.29,      "categoria": "Padaria",     "imagem": "" },
+  { "codigo": "018", "nome": "Sabão em Pó OMO 1kg",             "preco": 18.90,     "categoria": "Higiene",     "imagem": "" },
+  { "codigo": "019", "nome": "Cenoura (kg)",                    "preco": 3.99,      "categoria": "Verduras",    "imagem": "" },
+  { "codigo": "020", "nome": "Linguiça Toscana Seara 500g",     "preco": 14.90,     "categoria": "Açougue",     "imagem": "" }
+]

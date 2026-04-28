@@ -1,0 +1,491 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>M&M Supermercado</title>
+  <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800;900&family=Baloo+2:wght@700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css">
+  <link rel="icon" href="public/logo.png">
+</head>
+<body>
+
+<!-- ═══ HEADER ═══ -->
+<header>
+  <div class="brand">M&amp;M</div>
+
+  <div class="search-bar">
+    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#666" stroke-width="2.5">
+      <circle cx="11" cy="11" r="8"/><path d="m21 21-4.35-4.35"/>
+    </svg>
+    <input type="text" placeholder="Pesquise um produto" id="searchInput" />
+  </div>
+
+  <div class="header-icons">
+    <!-- Cart button (car icon visual identity from mockup) -->
+    <button class="cart-btn" id="cartBtn" title="Carrinho de compras">
+        <img  alt="carrinho de compras" src="/public/carro.png" class="carrinho">
+        <!-- Car SVG outline -->
+        <rect x="2" y="10" width="34" height="12" rx="3" fill="white"/>
+        <path d="M6 10 L10 4 H28 L32 10" stroke="white" stroke-width="2" fill="none"/>
+        <circle cx="10" cy="24" r="3" fill="white"/>
+        <circle cx="28" cy="24" r="3" fill="white"/>
+      </svg>
+      <span class="cart-badge" id="cartCount">0</span>
+    </button>
+
+    <!-- User button -->
+    <button class="user-btn" title="Minha conta">
+      <svg width="32" height="32" viewBox="0 0 32 32" fill="none">
+        <circle cx="16" cy="16" r="15" fill="white" opacity=".2" stroke="white" stroke-width="1.5"/>
+        <circle cx="16" cy="12" r="5" fill="white"/>
+        <path d="M6 26c0-5.523 4.477-10 10-10s10 4.477 10 10" fill="white"/>
+      </svg>
+    </button>
+  </div>
+</header>
+
+<!-- ═══ NAVBAR ═══ -->
+<nav>
+  <div class="nav-all">
+    <svg width="18" height="14" viewBox="0 0 18 14" fill="none">
+      <rect width="18" height="2" rx="1" fill="white"/>
+      <rect y="6" width="18" height="2" rx="1" fill="white"/>
+      <rect y="12" width="18" height="2" rx="1" fill="white"/>
+    </svg>
+    Todos
+  </div>
+
+  <div class="nav-item">
+    Açougue
+    <ul class="dropdown">
+      <li>Bovinos</li>
+      <li>Suínos</li>
+      <li>Aves</li>
+      <li>Embutidos</li>
+    </ul>
+  </div>
+
+  <div class="nav-item">
+    Verduras
+    <ul class="dropdown">
+      <li>Folhosas</li>
+      <li>Legumes</li>
+      <li>Temperos</li>
+    </ul>
+  </div>
+
+  <div class="nav-item">
+    Frutas
+    <ul class="dropdown">
+      <li>Tropicais</li>
+      <li>Cítricas</li>
+      <li>Importadas</li>
+    </ul>
+  </div>
+
+  <div class="nav-item">
+    Higiene
+    <ul class="dropdown">
+      <li>Cuidado Pessoal</li>
+      <li>Limpeza</li>
+      <li>Automotivo</li>
+    </ul>
+  </div>
+
+  <div class="nav-item">
+    Bebidas
+    <ul class="dropdown">
+      <li>Sucos</li>
+      <li>Refrigerantes</li>
+      <li>Lácteos</li>
+      <li>Águas</li>
+    </ul>
+  </div>
+
+  <div class="nav-item">
+    Padaria
+    <ul class="dropdown">
+      <li>Pães</li>
+      <li>Laticínios</li>
+      <li>Grãos e Cereais</li>
+    </ul>
+  </div>
+
+  <div class="nav-ofertas">Últimas ofertas</div>
+</nav>
+
+<!-- ═══ SLIDER ═══ -->
+<div class="slider-wrapper">
+  <div class="slides" id="slides">
+
+    <div class="slide slide-1">
+      <div class="slide-img-placeholder">
+        <svg width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="m3 9 4-4 4 4 4-4 4 4"/><circle cx="8.5" cy="14.5" r="2.5"/></svg>
+        Imagem
+      </div>
+      <div class="slide-content">
+        <h2>Aproveite as últimas ofertas</h2>
+        <p>Até 50% OFF</p>
+      </div>
+    </div>
+
+    <div class="slide slide-2">
+      <div class="slide-img-placeholder">
+        <svg width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="m3 9 4-4 4 4 4-4 4 4"/><circle cx="8.5" cy="14.5" r="2.5"/></svg>
+        Imagem
+      </div>
+      <div class="slide-content">
+        <h2>Até 25% OFF no hortifruti</h2>
+        <p>Aproveite já!</p>
+      </div>
+    </div>
+
+    <div class="slide slide-3">
+      <div class="slide-img-placeholder">
+        <svg width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="m3 9 4-4 4 4 4-4 4 4"/><circle cx="8.5" cy="14.5" r="2.5"/></svg>
+        Imagem
+      </div>
+      <div class="slide-content">
+        <h2>Frete grátis nas compras acima de R$80</h2>
+        <p>Só hoje!</p>
+      </div>
+    </div>
+
+    <div class="slide slide-4">
+      <div class="slide-img-placeholder">
+        <svg width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="m3 9 4-4 4 4 4-4 4 4"/><circle cx="8.5" cy="14.5" r="2.5"/></svg>
+        Imagem
+      </div>
+      <div class="slide-content">
+        <h2>Bônus na primeira compra</h2>
+        <p>10% de desconto!</p>
+      </div>
+    </div>
+
+  </div>
+
+  <button class="slider-arrow prev" id="prevBtn">
+    <svg width="10" height="16" viewBox="0 0 10 16" fill="none"><path d="M8 2L2 8l6 6" stroke="#333" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+  </button>
+  <button class="slider-arrow next" id="nextBtn">
+    <svg width="10" height="16" viewBox="0 0 10 16" fill="none"><path d="M2 2l6 6-6 6" stroke="#333" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+  </button>
+
+  <div class="slider-dots" id="sliderDots"></div>
+</div>
+
+<!-- ═══ PRODUCT SECTIONS ═══ -->
+<div class="sections-grid" id="sectionsGrid">
+  <!-- Rendered by JS -->
+</div>
+
+<!-- ═══ CART PANEL ═══ -->
+<div class="cart-overlay" id="cartOverlay">
+  <div class="cart-panel">
+    <div class="cart-header">
+      <h3>🛒 Carrinho de Compras</h3>
+      <button class="cart-close" id="cartClose">&times;</button>
+    </div>
+    <div class="cart-items" id="cartItems">
+      <p class="cart-empty">Seu carrinho está vazio.</p>
+    </div>
+    <div class="cart-footer">
+      <div class="cart-total">
+        <span>Total</span>
+        <span id="cartTotal">R$ 0,00</span>
+      </div>
+      <button class="btn-finalizar">Finalizar compra</button>
+    </div>
+  </div>
+</div>
+
+<!-- ═══ JAVASCRIPT (OOP skeleton) ═══ -->
+<script>
+  /* ─────────────────────────────────────────────
+     DATA — fetch from produtos.json in production;
+     here we embed it for standalone demo.
+  ──────────────────────────────────────────────── */
+  const PRODUTOS = [
+    { codigo:"001", nome:"Limpa Pneu AutoCraft",        preco:19.99, categoria:"Higiene"   },
+    { codigo:"002", nome:"Arroz Branco Camil 5kg",       preco:27.90, categoria:"Padaria"   },
+    { codigo:"003", nome:"Feijão Carioca Kicaldo 1kg",   preco:8.49,  categoria:"Padaria"   },
+    { codigo:"004", nome:"Azeite de Oliva Gallo 500ml",  preco:34.90, categoria:"Bebidas"   },
+    { codigo:"005", nome:"Leite Integral Parmalat 1L",   preco:5.29,  categoria:"Bebidas"   },
+    { codigo:"006", nome:"Frango Inteiro Congelado 2kg", preco:22.50, categoria:"Açougue"   },
+    { codigo:"007", nome:"Picanha Bovina kg",            preco:89.90, categoria:"Açougue"   },
+    { codigo:"008", nome:"Banana Prata (kg)",            preco:4.99,  categoria:"Frutas"    },
+    { codigo:"009", nome:"Maçã Fuji (kg)",               preco:9.90,  categoria:"Frutas"    },
+    { codigo:"010", nome:"Tomate Italiano (kg)",         preco:6.99,  categoria:"Verduras"  },
+    { codigo:"011", nome:"Alface Crespa (unid.)",        preco:3.49,  categoria:"Verduras"  },
+    { codigo:"012", nome:"Detergente Ypê 500ml",         preco:2.99,  categoria:"Higiene"   },
+    { codigo:"013", nome:"Shampoo Seda 350ml",           preco:12.90, categoria:"Higiene"   },
+    { codigo:"014", nome:"Refrigerante Coca-Cola 2L",    preco:9.99,  categoria:"Bebidas"   },
+    { codigo:"015", nome:"Suco de Laranja Del Valle 1L", preco:7.49,  categoria:"Bebidas"   },
+    { codigo:"016", nome:"Pão de Forma Wickbold 500g",   preco:8.90,  categoria:"Padaria"   },
+    { codigo:"017", nome:"Iogurte Grego Danone 100g",    preco:4.29,  categoria:"Padaria"   },
+    { codigo:"018", nome:"Sabão em Pó OMO 1kg",          preco:18.90, categoria:"Higiene"   },
+    { codigo:"019", nome:"Cenoura (kg)",                 preco:3.99,  categoria:"Verduras"  },
+    { codigo:"020", nome:"Linguiça Toscana Seara 500g",  preco:14.90, categoria:"Açougue"   }
+  ];
+
+  /* ─────────────────────────────────────────────
+     CLASS: Product
+  ──────────────────────────────────────────────── */
+  class Product {
+    constructor({ codigo, nome, preco, categoria, imagem = "" }) {
+      this.codigo    = codigo;
+      this.nome      = nome;
+      this.preco     = preco;
+      this.categoria = categoria;
+      this.imagem    = imagem;
+    }
+
+    get precoFormatado() {
+      return this.preco.toLocaleString('pt-BR', { style:'currency', currency:'BRL' });
+    }
+
+    renderCard() {
+      const card = document.createElement('div');
+      card.className = 'product-card';
+      card.innerHTML = `
+        <div class="product-img">
+          ${this.imagem
+            ? `<img src="${this.imagem}" alt="${this.nome}" style="width:100%;height:100%;object-fit:cover;border-radius:6px;">`
+            : `<svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="m3 9 4-4 4 4 4-4 4 4"/><circle cx="8.5" cy="14.5" r="2.5"/></svg><span>Imagem</span>`
+          }
+        </div>
+        <div class="product-info">
+          <div class="product-name">${this.nome}</div>
+          <div class="product-code">#${this.codigo}</div>
+          <div class="product-price">${this.precoFormatado}</div>
+        </div>
+        <button class="btn-comprar">Comprar</button>
+      `;
+      card.querySelector('.btn-comprar').addEventListener('click', () => {
+        Cart.instance.addItem(this);
+      });
+      return card;
+    }
+  }
+
+  /* ─────────────────────────────────────────────
+     CLASS: Cart (Singleton)
+  ──────────────────────────────────────────────── */
+  class Cart {
+    static instance = null;
+
+    constructor() {
+      if (Cart.instance) return Cart.instance;
+      this.items = [];
+      Cart.instance = this;
+    }
+
+    addItem(product) {
+      const existing = this.items.find(i => i.product.codigo === product.codigo);
+      if (existing) {
+        existing.qty++;
+      } else {
+        this.items.push({ product, qty: 1 });
+      }
+      this.render();
+      this.open();
+    }
+
+    removeItem(codigo) {
+      this.items = this.items.filter(i => i.product.codigo !== codigo);
+      this.render();
+    }
+
+    get total() {
+      return this.items.reduce((sum, i) => sum + i.product.preco * i.qty, 0);
+    }
+
+    get count() {
+      return this.items.reduce((sum, i) => sum + i.qty, 0);
+    }
+
+    render() {
+      const container = document.getElementById('cartItems');
+      const badge     = document.getElementById('cartCount');
+      const totalEl   = document.getElementById('cartTotal');
+
+      badge.textContent = this.count;
+      totalEl.textContent = this.total.toLocaleString('pt-BR', { style:'currency', currency:'BRL' });
+
+      if (this.items.length === 0) {
+        container.innerHTML = '<p class="cart-empty">Seu carrinho está vazio.</p>';
+        return;
+      }
+
+      container.innerHTML = '';
+      this.items.forEach(({ product, qty }) => {
+        const el = document.createElement('div');
+        el.className = 'cart-item';
+        el.innerHTML = `
+          <div class="cart-item-img">
+            ${product.imagem
+              ? `<img src="${product.imagem}" alt="${product.nome}" style="width:100%;height:100%;object-fit:cover;border-radius:6px;">`
+              : '<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#ccc" stroke-width="1.5"><rect x="3" y="3" width="18" height="18" rx="2"/></svg>'}
+          </div>
+          <div class="cart-item-info">
+            <div class="cart-item-name">${product.nome} ${qty > 1 ? `(x${qty})` : ''}</div>
+            <div class="cart-item-price">${(product.preco * qty).toLocaleString('pt-BR', { style:'currency', currency:'BRL' })}</div>
+          </div>
+          <button class="cart-item-remove" data-codigo="${product.codigo}">&times;</button>
+        `;
+        el.querySelector('.cart-item-remove').addEventListener('click', () => this.removeItem(product.codigo));
+        container.appendChild(el);
+      });
+    }
+
+    open()  { document.getElementById('cartOverlay').classList.add('open'); }
+    close() { document.getElementById('cartOverlay').classList.remove('open'); }
+  }
+
+  /* ─────────────────────────────────────────────
+     CLASS: Slider
+  ──────────────────────────────────────────────── */
+  class Slider {
+    constructor(slidesEl, dotsEl, prevBtn, nextBtn) {
+      this.slidesEl = slidesEl;
+      this.dotsEl   = dotsEl;
+      this.current  = 0;
+      this.total    = slidesEl.children.length;
+
+      // Build dots
+      for (let i = 0; i < this.total; i++) {
+        const d = document.createElement('div');
+        d.className = 'dot' + (i === 0 ? ' active' : '');
+        d.addEventListener('click', () => this.goTo(i));
+        dotsEl.appendChild(d);
+      }
+
+      prevBtn.addEventListener('click', () => this.prev());
+      nextBtn.addEventListener('click', () => this.next());
+
+      // Auto-play
+      this.interval = setInterval(() => this.next(), 4000);
+    }
+
+    goTo(n) {
+      this.current = (n + this.total) % this.total;
+      this.slidesEl.style.transform = `translateX(-${this.current * 100}%)`;
+      this.dotsEl.querySelectorAll('.dot').forEach((d, i) => {
+        d.classList.toggle('active', i === this.current);
+      });
+    }
+
+    next() { this.goTo(this.current + 1); }
+    prev() { this.goTo(this.current - 1); }
+  }
+
+  /* ─────────────────────────────────────────────
+     CLASS: ProductSection
+  ──────────────────────────────────────────────── */
+  class ProductSection {
+    constructor(title, products) {
+      this.title    = title;
+      this.products = products;
+    }
+
+    render() {
+      const card = document.createElement('div');
+      card.className = 'section-card';
+      card.innerHTML = `<div class="section-title">${this.title}</div>`;
+      this.products.slice(0, 2).forEach(p => card.appendChild(p.renderCard()));
+      return card;
+    }
+  }
+
+  /* ─────────────────────────────────────────────
+     CLASS: Store — bootstraps everything
+  ──────────────────────────────────────────────── */
+  class Store {
+    constructor(produtos) {
+      this.catalog = produtos.map(p => new Product(p));
+      this.cart    = new Cart();
+    }
+
+    init() {
+      // Slider
+      new Slider(
+        document.getElementById('slides'),
+        document.getElementById('sliderDots'),
+        document.getElementById('prevBtn'),
+        document.getElementById('nextBtn')
+      );
+
+      // Cart toggle
+      document.getElementById('cartBtn').addEventListener('click', () => this.cart.open());
+      document.getElementById('cartClose').addEventListener('click', () => this.cart.close());
+      document.getElementById('cartOverlay').addEventListener('click', e => {
+        if (e.target === e.currentTarget) this.cart.close();
+      });
+
+      // Render sections
+      this._renderSections();
+
+      // Search
+      document.getElementById('searchInput').addEventListener('input', e => {
+        this._search(e.target.value.trim().toLowerCase());
+      });
+
+      // Initial cart render
+      this.cart.render();
+    }
+
+    _renderSections() {
+      const grid = document.getElementById('sectionsGrid');
+      grid.innerHTML = '';
+
+      const sectionDefs = [
+        { title: 'Melhores ofertas',      filter: p => ['Higiene','Açougue'].includes(p.categoria) },
+        { title: 'Frete grátis',          filter: p => ['Bebidas','Frutas'].includes(p.categoria)  },
+        { title: 'Bônus de primeira compra', filter: p => ['Verduras','Padaria'].includes(p.categoria) }
+      ];
+
+      sectionDefs.forEach(def => {
+        const products = this.catalog.filter(def.filter);
+        const section  = new ProductSection(def.title, products);
+        grid.appendChild(section.render());
+      });
+    }
+
+    _search(query) {
+      if (!query) { this._renderSections(); return; }
+
+      const results = this.catalog.filter(p =>
+        p.nome.toLowerCase().includes(query) ||
+        p.categoria.toLowerCase().includes(query) ||
+        p.codigo.includes(query)
+      );
+
+      const grid = document.getElementById('sectionsGrid');
+      grid.innerHTML = '';
+
+      const section = new ProductSection(
+        `Resultados para "${query}" (${results.length})`,
+        results
+      );
+      // Override to show all results
+      const card = document.createElement('div');
+      card.className = 'section-card';
+      card.style.gridColumn = '1 / -1';
+      card.innerHTML = `<div class="section-title">Resultados para "${query}" (${results.length})</div>`;
+      const inner = document.createElement('div');
+      inner.style.cssText = 'display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:10px;';
+      results.forEach(p => inner.appendChild(p.renderCard()));
+      card.appendChild(inner);
+      grid.appendChild(card);
+    }
+  }
+
+  /* ─────────────────────────────────────────────
+     Bootstrap
+  ──────────────────────────────────────────────── */
+  const store = new Store(PRODUTOS);
+  store.init();
+</script>
+</body>
+</html>
